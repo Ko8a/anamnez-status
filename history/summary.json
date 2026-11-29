@@ -5,19 +5,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.anamnez.kz.ico",
     "slug": "prilozhenie-dlya-vrachej",
     "status": "up",
-    "uptime": "99.98%",
-    "uptimeDay": "99.30%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.98%",
-    "time": 2514,
-    "timeDay": 2313,
-    "timeWeek": 2122,
-    "timeMonth": 2372,
-    "timeYear": 2514,
-    "dailyMinutesDown": {
-      "2026-11-28": 10
-    }
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 2509,
+    "timeDay": 2289,
+    "timeWeek": 2145,
+    "timeMonth": 2353,
+    "timeYear": 2509,
+    "dailyMinutesDown": {}
   },
   {
     "name": "API",
@@ -25,19 +23,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.anamnez.kz.ico",
     "slug": "api",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.63%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
-    "time": 1171,
-    "timeDay": 929,
-    "timeWeek": 910,
-    "timeMonth": 1062,
-    "timeYear": 1171,
-    "dailyMinutesDown": {
-      "2026-11-28": 5
-    }
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 1159,
+    "timeDay": 860,
+    "timeWeek": 885,
+    "timeMonth": 1060,
+    "timeYear": 1159,
+    "dailyMinutesDown": {}
   },
   {
     "name": "ИИ (анамнез, Copilot, распознавание речи)",
@@ -46,18 +42,16 @@
     "slug": "ii-anamnez-copilot-raspoznavanie-rechi",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.97%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 986,
-    "timeDay": 1025,
-    "timeWeek": 921,
-    "timeMonth": 931,
-    "timeYear": 986,
-    "dailyMinutesDown": {
-      "2026-11-28": 0
-    }
+    "time": 988,
+    "timeDay": 1038,
+    "timeWeek": 907,
+    "timeMonth": 922,
+    "timeYear": 988,
+    "dailyMinutesDown": {}
   },
   {
     "name": "Сайт anamnez.kz",
@@ -70,11 +64,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 577,
-    "timeDay": 302,
-    "timeWeek": 452,
-    "timeMonth": 525,
-    "timeYear": 577,
+    "time": 574,
+    "timeDay": 456,
+    "timeWeek": 470,
+    "timeMonth": 521,
+    "timeYear": 574,
     "dailyMinutesDown": {}
   }
 ]
